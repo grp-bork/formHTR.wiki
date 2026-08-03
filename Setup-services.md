@@ -1,5 +1,7 @@
 These instructions describe how to set up the individual services required for this tool to function. They are kept as up to date as possible; however, no direct links are included, and no responsibility is assumed for any discrepancies, as these services change frequently and evolve over time.
 
+All three services provide free tier for their usage with a limited capacity. Details on the pricing of the individual services are linked below.
+
 ## Google Cloud (Vision API)
 
 1. Go to **Google Cloud Console**  
@@ -41,6 +43,8 @@ These instructions describe how to set up the individual services required for t
 }
 ```
 
+([pricing](https://cloud.google.com/vision/pricing))
+
 ## Amazon Textract
 
 1. Search for and go to **IAM**  
@@ -68,6 +72,8 @@ __Amazon__
 }
 ```
 
+([pricing](https://aws.amazon.com/textract/pricing/]))
+
 ## Azure AI Document Intelligence
 
 1. Search for and click **Computer Vision**  
@@ -82,3 +88,5 @@ __Amazon__
     "ENDPOINT": "https://ENDPOINT"
 }
 ```
+
+([pricing](https://azure.microsoft.com/en-us/pricing/details/document-intelligence/))
