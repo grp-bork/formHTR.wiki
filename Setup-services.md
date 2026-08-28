@@ -1,6 +1,6 @@
 These instructions describe how to set up the individual services required for this tool to function. They are kept as up to date as possible; however, no direct links are included, and no responsibility is assumed for any discrepancies, as these services change frequently and evolve over time.
 
-All three services provide free tier for their usage with a limited capacity. Details on the pricing of the individual services are linked below.
+All three services provide free tier for their usage with a limited capacity. Details on the pricing of the individual services are linked below. While the free tier is available, payment details might be required by the services anyway.
 
 ## Google Cloud (Vision API)
 
